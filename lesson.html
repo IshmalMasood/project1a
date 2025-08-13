@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javascript</title>
+    </head>
+    <body>
+        
+    <button onclick="submit()" style="background-color: cornflowerblue; color: black;
+        padding: 10px; width: 100px ; height: 60px;">Enter</button><br><br>
+
+    <button onclick="reset()" style="background-color: deepskyblue; color: black; padding: 10px; width: 100px; height: 60px" >press</button>
+
+
+   <script>
+      class day {
+        enter (name,number) {
+             alert("Hello " + name + ", you seat number is " + number)
+        }
+
+        Press (name,number) {
+            alert("Goodbye " + name + ", you seat number is " + number)
+        } 
+        
+      }
+
+      class person extends day {
+        constructor() {
+            alert("the form is submitted")
+        }
+      }
+
+       var john = new day
+
+        function submit() {
+            john.enter("John", 245)
+        }
+
+        var joe = new day
+
+        function reset() {
+            joe.Press("Joe", 456)
+        }
+
+        var jane = new person()
+
+        jane.submit("Jane", 256);
+    
+    
+   </script>
+
+
+    </body>
+</html>
